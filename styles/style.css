@@ -2,4 +2,341 @@
 
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  background-image: var(--bg-image);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-color: var(--bg-color);
+}
+
+.decorated-zone {
+  padding: 10px;
+}
+
+.header {
+  height: 100vh;
+  min-height: 600px;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-content: space-evenly;
+}
+
+.header-lamp {
+  position: absolute;
+  inline-size: fit-content;
+  justify-self: end;
+  height: fit-content;
+  padding-right: 9px;
+}
+
+.header-text {
+  font-family: "IBM Plex Mono", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  color: var(--txt-dark-color);
+  text-transform: uppercase;
+  letter-spacing: 0%;
+}
+
+span.header-lamp-text::after {
+  content: "•";
+  margin-left: 5px;
+  color: var(--txt-dark-color);
+  text-shadow: 0px 0px 4px var(--txt-shadow-color);
+  font-size: 18px;
+  text-align: center;
+}
+
+.header__theme-menu {
+  width: fit-content;
+  inline-size: fit-content;
+  justify-self: end;
+  height: fit-content;
+}
+
+.header__theme-menu-list {
+  width: fit-content;
+  height: fit-content;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+}
+
+.header__theme-menu-item {
+  width: 110px;
+  height: 30px;
+}
+
+.header__theme-menu-button {
+  text-transform: lowercase;
+  width: 100%;
+  height: 100%;
+  background-color: unset;
+  border: none;
+}
+
+.header__theme-menu-button:hover {
+  border: 1px solid var(--br-dec-color-hov);
+}
+
+.header__theme-menu-button:focus {
+  outline: none;
+  border: 1px solid var(--br-dec-color);
+  border-top: none;
+  border-right: none;
+  border-left: none;
+}
+
+.header__theme-menu-button_active {
+  border: 1px solid var(--br-dec-color);
+  pointer-events: none;
+}
+
+.header-text-title-name {
+  text-transform: lowercase;
+  color: var(--txt-title);
+  font-weight: 700;
+  font-style: Bold;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 83%;
+  letter-spacing: 0%;
+  text-align: start;
+  text-shadow: 4px 4px var(--txt-shadow-color);
+}
+
+.header-title-box {
+  height: fit-content;
+  width: 100%;
+}
+
+.header-box-text {
+  background-color: var(--bg-box-color);
+  text-align: start;
+  font-family: "IBM Plex Mono", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23.4px;
+  letter-spacing: 0%;
+  text-transform: none;
+  color: var(--txt-color);
+}
+
+.decorated-zone-rectangle-top {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 25px;
+  height: 25px;
+  border: 1px solid var(--br-dec-color);
+  border-left: 0;
+  border-bottom: 0;
+}
+
+.decorated-zone-rectangle-bottom {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  width: 25px;
+  height: 25px;
+  border: 1px solid var(--br-dec-color);
+  border-right: 0;
+  border-top: 0;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 50px;
+  padding: 0 10px;
+}
+
+.main-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.main-section-title {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.main-title-section {
+  font-family: "IBM Plex Mono", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23.4px;
+  letter-spacing: 0%;
+  color: var(--txt-dark-color);
+}
+
+.title-decor {
+  background-color: var(--bg-box-color);
+}
+
+.main-inf-title {
+  font-family: "IBM Plex Mono", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23.4px;
+  letter-spacing: 0%;
+  color: var(--txt-color);
+}
+
+.main-inf-text {
+  font-family: "IBM Plex Mono", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 23.4px;
+  letter-spacing: 0%;
+  color: var(--txt-inf-color);
+}
+
+a:hover {
+  border-bottom: 1px solid var(--txt-inf-color);
+}
+
+a {
+  text-decoration: none;
+  text-shadow: 2px 2px var(--txt-shadow-color);
+}
+
+.main-inf-text a:focus {
+  outline: 1px solid var(--txt-inf-color);
+}
+
+.main-title-section-inf {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.main-inf-decor-text {
+  font-family: "IBM Plex Mono", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 23.4px;
+  letter-spacing: 0%;
+  color: var(--txt-color);
+  background-color: var(--br-dark-color);
+  width: 100%;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  overflow: hidden;
+  gap: 10px;
+}
+
+.gallery__item {
+  box-sizing: border-box;
+  min-block-size: 4.3em;
+  margin: 0;
+}
+
+.gallery img {
+  inline-size: 100%;
+  block-size: 100%;
+  max-block-size: 100%;
+  object-fit: cover;
+}
+
+.footer {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-text-title-name {
+  font-family: "IBM Plex Mono", sans-serif;
+  text-align: center;
+  text-transform: lowercase;
+  color: var(--txt-title);
+  font-weight: 700;
+  font-style: Bold;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 83%;
+  letter-spacing: 0%;
+  text-shadow: 4px 4px var(--txt-shadow-color);
+}
+
+@media (width >= 768px) {
+  .header-title-box {
+    width: 50%;
+    justify-self: end;
+  }
+
+  .main {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .main-title-section {
+    grid-column: 1;
+  }
+
+  .main-section {
+    grid-column: 2;
+  }
+
+  .main-section-long {
+    grid-column: 1/3;
+  }
+
+  .main-title-section-gallery {
+    display: grid;
+    grid-column: 1/3;
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 230px 1fr;
+    grid-template-rows: 1fr 230px 1.5fr;
+    grid-auto-flow: dense;
+    gap: 20px;
+  }
+
+  .gallery__item:nth-child(1) {
+    grid-column: span 2;
+    grid-row: 1;
+  }
+
+  .gallery__item:nth-child(2) {
+    grid-column: 3;
+    grid-row: span 2;
+  }
+  .gallery__item:nth-child(3) {
+    grid-column: 1;
+    grid-row: span 2;
+  }
+  .gallery__item:nth-child(4) {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .gallery__item:nth-child(5) {
+    grid-column: 2 / span 2;
+    grid-row: 3;
+  }
+}
+
+@media (width >= 1024px) {
+  .header {
+    align-content: normal;
+  }
+  .header__theme-menu {
+    justify-self: center;
+  }
+  .header__theme-menu-list {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+  }
+  .main-section-long {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
 }
