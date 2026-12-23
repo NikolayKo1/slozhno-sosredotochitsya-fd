@@ -15,24 +15,8 @@
   --txt-title: #db00ff;
   --txt-inf-color: #f1b2ce;
   --br-dec-color:#ff0070;
-  --br-dec-color-hov:#ff007040;
+  --br-dec-color-hov:#ff007066;
   .header-lamp {
-  display: block;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-  --bg-image: url(../images/cover-image-dark.png);
-  --bg-color: #000028;
-  --txt-color:#000028;
-  --txt-dark-color: #ff0070;
-  --txt-shadow-color: #ff0070;
-  --bg-box-color: #ff0070;
-  --br-dark-color: #ff0070;
-  --txt-title: #db00ff;
-  --txt-inf-color: #f1b2ce;
-  --br-dec-color:#ff0070;
-  --br-dec-color-hov:#ff007040;
+    display: grid;
   }
 }
